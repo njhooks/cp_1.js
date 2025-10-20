@@ -55,3 +55,5 @@ form.addEventListener("submit", (e) => {
   count.textContent = "0 / 200";
   msgs.textContent = "";
 });
+
+// Note added for submission purposes
