@@ -56,4 +56,5 @@ form.addEventListener("submit", (e) => {
   msgs.textContent = "";
 });
 
-// Note added for submission purposes
+// Note added for commit to be processed.
+// Second note added for commit to be pushed to main.
